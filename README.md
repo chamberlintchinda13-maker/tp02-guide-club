@@ -1,4 +1,5 @@
 # Guide du club
 
-Le club se reunit chaque mercredi  
+Le club se reunit chaque mercredi
 La reunion commence a 15h
+Contactez le bureau du club.
